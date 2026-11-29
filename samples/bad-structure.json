@@ -1,0 +1,1 @@
+{"types": {"Mail": [{"name": "from", "type": "Person"}, {"name": "amount", "type": "uint"}, {"name": "note", "type": "strng"}, {"name": "tags", "type": "bytes33[]"}], "Person": [{"name": "wallet", "type": "address"}, {"name": "oops"}]}, "primaryType": "Letter", "domain": {"name": "x"}, "message": {}}
